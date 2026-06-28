@@ -1,0 +1,3 @@
+Me ha parecido impresionante cómo la IA ha podido encontrar todos los posibles caminos no cubiertos por la user story. Además, no sólo eso, sino que ha encontrado los posibles riesgos de integración con Google, tales como los procesos de aprobación de aplicaciones, existencia de dobles cuentas, con todo lo que ello conlleva, etc.
+Es complicado escribir un prompt lo suficientemente exhaustivo, y si no lo eres, estás perdido. 
+El patrón poke-holes ha encontrado bastantes cosas, como, por ejemplo, la gestión de caducidad de los tokens, que, aunque cualquier desarrollador con experiencia conoce, no estaba especificado.
